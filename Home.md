@@ -1,1 +1,1 @@
-Welcome to the wireless-network wiki!
+무선 네트워크 프로젝트의 기획 과정과 협업을 체계적으로 정리한 문서입니다.
