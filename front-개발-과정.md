@@ -1,3 +1,7 @@
+## 담당 개발자
+- 이태규 
+- 나예원 
+
 React 와 React Native 를 이용해서 
 웹페이지와 모바일 앱 동시 개발 진행
 
@@ -7,6 +11,7 @@ React 와 React Native 를 이용해서
 서버 통신 Restful api
 
 
+## 알아야하는 정보 
 - 지도 API
 - 지도 API 마커 생성 방법
 - 지도 API 마커 클릭 이벤트 
