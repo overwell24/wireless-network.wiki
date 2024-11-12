@@ -23,7 +23,9 @@
 ## 에러사항 해결 시도한 점
 #### 1. 압력센서의 값을 아두이노로 받기
 - 아두이노가 IDE에서 작성한 코드를 받지 못하는 에러 
+
 <img src="https://github.com/user-attachments/assets/150d1aeb-3cab-4137-957d-d6e56f232953" width=300 height=300> <br>
+
 1-1. FTDI USB드라이버 설치 -> 최적의 소프트웨어 이미 설치됨<br>
 1-2. 장치관리자 포트 업데이트 -> 이미 최신 포트<br>
 1-3. 아두이노 IDE 재설치(다른 버전) > 실패<br>
