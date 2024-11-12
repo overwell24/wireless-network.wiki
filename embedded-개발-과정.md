@@ -6,8 +6,7 @@
 
 ## 준비물 
 - 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
-<img src="https://github.com/user-attachments/assets/b64b9ac6-fb7b-4920-a2eb-6d603adffa0d.png  width="200" height="400"/>
-
+<img src="https://github.com/user-attachments/assets/b8161b73-913c-4a0b-924b-7e1a922345e3" width=500 height=500>
 
 
 
