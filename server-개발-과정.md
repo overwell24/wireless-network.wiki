@@ -15,10 +15,9 @@
 
 ### 1.3 두 방식 비교
 
-#### 1.3.1 `Cafe.create_with_location()` 방식
-
-- 간단한 인터페이스만으로 `Cafe`와 `Location` 객체를 동시에 생성하고 관계를 설정한다.
-- 내부 구현을 몰라도 `Cafe` 객체를 생성할 수 있다.
+- `Cafe.create_with_location()` 방식
+  - 간단한 인터페이스만으로 `Cafe`와 `Location` 객체를 동시에 생성하고 관계를 설정한다.
+  - 내부 구현을 몰라도 `Cafe` 객체를 생성할 수 있다.
 
 ```python
 class Cafe(db.Model):
@@ -33,10 +32,9 @@ class Cafe(db.Model):
 new_cafe = Cafe.create_with_location(cafe_name="Inha Technical College Cafe", lat=37.4563, lng=126.6523, num_tables=10)
 ```
 
-#### 1.3.2 개별 객체 생성 방식
-
-- `Location` 객체를 먼저 생성하고, 그 후 `Cafe` 객체를 생성하여 관계를 외부에서 직접 설정한다.
-- 객체 간 관계 설정을 **외부에서 관리**해야 하므로, 코드가 길어지고 복잡해진다.
+- 개별 객체 생성 방식
+  - `Location` 객체를 먼저 생성하고, 그 후 `Cafe` 객체를 생성하여 관계를 외부에서 직접 설정한다.
+  - 객체 간 관계 설정을 **외부에서 관리**해야 하므로, 코드가 길어지고 복잡해진다.
 
 ```python
 location = Location(lat=37.4563, lng=126.6523)
