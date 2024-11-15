@@ -7,9 +7,8 @@
 ## 사용한 센서 및 모듈
 - 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
 <img src="https://github.com/user-attachments/assets/b06b9eb6-7cf9-4ff5-93a3-2977f1ebb915" width=300 height=300>
-
-- 참고한 결선도
 <img src="https://github.com/user-attachments/assets/0746a364-5448-454a-8ce5-e12aa6b9a156" width=300 height=300>
+
 ## 진행
 1. 압력센서의 값을 아두이노로 받기
 
