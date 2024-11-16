@@ -12,11 +12,11 @@
 ## 진행
 1. 압력센서의 값을 아두이노로 받기
 
+<img src="https://github.com/user-attachments/assets/5e331901-1706-4904-a0ae-974d07f7d0b8" width=300 height=300>
 
-<img src="https://github.com/user-attachments/assets/ade7eeba-e489-4694-9fd0-3e9db383790d" width=300 height=300>
-<img src="https://github.com/user-attachments/assets/5e331901-1706-4904-a0ae-974d07f7d0b8" width=300 height=300> <br>
+2.AT명령어로 모듈 동작 확인
 
-
+<img src="https://github.com/user-attachments/assets/a05cea46-d2f5-471f-b3ae-5461c4b6021b" width=300 height=300>
 
 
 
