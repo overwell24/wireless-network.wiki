@@ -26,6 +26,7 @@ React 와 React Native 를 이용해서
 <img width="1726" alt="스크린샷 2024-11-19 오후 3 47 23" src="https://github.com/user-attachments/assets/43c54df6-5491-4204-af46-e584671cfd76">
 
 (더미 데이터를 이용해서 혼잡도 계산 및 좌석 배치도 테스트 진행)
-<img width="1726" alt="스크린샷 2024-11-19 오후 3 47 23" src="https://github.com/user-attachments/assets/26402415-00bc-4eb0-ab91-678ef9df2b1b">
+<img width="384" alt="스크린샷 2024-11-19 오후 3 49 10" src="https://github.com/user-attachments/assets/732e1c4c-c485-400b-85bc-ccd69625730b">
 
+## 2회차 개발 진행
 
