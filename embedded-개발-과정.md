@@ -16,11 +16,11 @@
 
 2.AT명령어로 모듈 동작 확인
 
-<img src="https://github.com/user-attachments/assets/a05cea46-d2f5-471f-b3ae-5461c4b6021b" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/a05cea46-d2f5-471f-b3ae-5461c4b6021b" width=500 height=300>
 
 3. HTTP 요청 확인
 
-<img src="https://github.com/user-attachments/assets/ae2d90e1-a327-45b8-932b-270794e250bb" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/ae2d90e1-a327-45b8-932b-270794e250bb" width=500 height=300>
 
 4. 압력센의 값을 측정해서 서버에 전송 확인
 
@@ -38,8 +38,8 @@
 1-4. 내장된 아두이노에서 WIFI모듈을 별도로 구입해서 사용하기로 결정<br>
 
 #### 2. ESP8266라이브러리 포트 인식 에러
-2-1. ESP8266라이브러리를 사용하면 코드가 간소화되고 가독성이 좋아지지만 포트를 인식하지 못하는 오류 
-2-2. AT명령어를 이용해서 WIFI모듈 사용
+2-1. ESP8266라이브러리를 사용하면 코드가 간소화되고 가독성이 좋아지지만 포트를 인식하지 못하는 오류 <br>
+2-2. AT명령어를 이용해서 WIFI모듈 사용<br>
 
 #### 3. 모듈을 이용해서 HTTPP 통신이 불안정
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 오류 
