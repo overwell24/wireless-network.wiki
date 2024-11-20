@@ -6,7 +6,7 @@
 
 ## 사용한 센서 및 모듈
 - 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
-<img src="https://github.com/user-attachments/assets/b06b9eb6-7cf9-4ff5-93a3-2977f1ebb915" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/c21b3275-29b4-493e-9404-ac8fcf59b7cf" width=300 height=300>
 
 
 ## 진행
@@ -41,7 +41,7 @@
 #### 2. 모듈을 이용해서 HTTPP 통신이 불안정
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 오류 <br>
 - 통신이 돼도 느림<br>
-2-1. 아두이노와 ESP센서의 연결을 바꿔서 진행<br>
+- 아두이노와 ESP센서의 연결을 바꿔서 진행<br>
 
 수정 전 <br>
 <img src="https://github.com/user-attachments/assets/e8df76e6-84e3-44a8-a5fb-9d98b90bcf32" width=300 height=300>
