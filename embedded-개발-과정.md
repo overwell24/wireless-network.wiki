@@ -41,11 +41,10 @@
 #### 2. 모듈을 이용해서 HTTPP 통신이 불안정
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 오류 <br>
 - 통신이 돼도 느림<br>
-
-3-1. 아두이노와 ESP센서의 연결을 바꿔서 진행
-수정 전 
+3-1. 아두이노와 ESP센서의 연결을 바꿔서 진행<br>
+수정 전 <br>
 <img src="https://github.com/user-attachments/assets/e8df76e6-84e3-44a8-a5fb-9d98b90bcf32" width=300 height=300>
 
-수정 후
+수정 후<br>
 <img src="https://github.com/user-attachments/assets/990a22b5-7e7d-4dc9-a2ea-4df1fd489d09" width=300 height=300>
 
