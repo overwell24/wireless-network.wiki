@@ -1,25 +1,20 @@
 ## 담당 개발자
 - 박상천
 
-## 개발 중 알게 된 사실
+## 개념 정리
 
-### 1. 객체 간 의존성 관리 (Factory Method 사용)
+## 객체 지향 설계 적용
+개발 도중 "이런 방식으로 코드를 구현하는 것이 과연 적절한 방법일까?"라는 의문이 들었다. <br/>
+코드가 동작은 했지만, 유지보수와 확장성 측면에서 한계를 느꼈기 때문이다. <br/>
+이를 해결하기 위해 객체지향 설계 원칙을 적용하여 코드를 개선하기로 해보기로 했다. <br/>
 
-#### 1.1 알게 된 사실
-- `Cafe` 객체와 `Location` 객체의 관계를 설정하면서, 객체 간 의존성을 깔끔하게 관리하기 위해 Factory Method 패턴을 사용했다.
-- Factory Method를 사용하면 객체 간 관계를 외부에서 신경 쓰지 않고, 내부에서 관리할 수 있다.
+### 1. 추상화를 통한 세부 구현 감추기
+첫 번째로, 추상화를 적용하여 세부 구현을 숨기고, 필요한 기능만 외부에 노출하도록 설계했다. <br/>
+`create_with_location` 메서드를 사용해 `Cafe`와 `Location` 객체 생성 및 관계 설정 로직을 캡슐화했다.
 
-#### 1.2 캡슐화와 인터페이스 제공
-- 캡슐화를 통해, 외부에서는 객체의 내부 구현을 몰라도 필요한 인터페이스만 사용하여 객체를 생성할 수 있다. 
-- `Cafe.create_with_location()` 메서드는 `Cafe` 객체와 `Location` 객체를 생성하는 과정을 단 하나의 인터페이스로 제공하여, 내부 구조를 몰라도 사용자가 쉽게 객체를 생성할 수 있게 한다.
-
-#### 1.3 두 방식 비교
-
-- `Cafe.create_with_location()` 방식
-  - 간단한 인터페이스만으로 `Cafe`와 `Location` 객체를 동시에 생성하고 관계를 설정한다.
-  - 내부 구현을 몰라도 `Cafe` 객체를 생성할 수 있다.
-
+#### 수정코드
 ```python
+# models.py
 class Cafe(db.Model):
     @classmethod
     def create_with_location(cls, cafe_name, lat, lng, num_tables=0):
@@ -29,14 +24,13 @@ class Cafe(db.Model):
         db.session.commit()
         return new_cafe
 
+# routers.py 
 new_cafe = Cafe.create_with_location(cafe_name="Inha Technical College Cafe", lat=37.4563, lng=126.6523, num_tables=10)
 ```
 
-- 개별 객체 생성 방식
-  - `Location` 객체를 먼저 생성하고, 그 후 `Cafe` 객체를 생성하여 관계를 외부에서 직접 설정한다.
-  - 객체 간 관계 설정을 **외부에서 관리**해야 하므로, 코드가 길어지고 복잡해진다.
-
+#### 기존 코드
 ```python
+# routers.py
 location = Location(lat=37.4563, lng=126.6523)
 db.session.add(location)
 db.session.commit()
@@ -45,7 +39,3 @@ db.session.add(new_cafe)
 db.session.commit()
 ```
 
-#### 1.4 결론
-- `Cafe.create_with_location()` 방식은 간결하고 유지보수가 용이하다. 외부에서는 `Cafe` 객체만 생성하면 되며, 내부에서 `Location` 객체와의 관계를 자동으로 설정한다.
-- 개별 객체 생성 방식은 객체 간 관계를 외부에서 명시적으로 설정해야 하므로 코드가 복잡해지고 관리하기 어려워진다.
-- Factory Method 패턴을 사용하여, 내부 구현을 몰라도 필요한 인터페이스만 사용하도록 하면, 코드의 가독성과 유지보수성을 높일 수 있다.
