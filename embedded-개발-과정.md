@@ -37,16 +37,15 @@
 1-3. 보드 매니저 설치(최신버전 > 2.6.0 > 2.6.3) -> 실패<br>
 1-4. 내장된 아두이노에서 WIFI모듈을 별도로 구입해서 사용하기로 결정<br>
 
-#### 2. ESP8266라이브러리 포트 인식 에러
-2-1. ESP8266라이브러리를 사용하면 코드가 간소화되고 가독성이 좋아지지만 포트를 인식하지 못하는 오류 <br>
-2-2. AT명령어를 이용해서 WIFI모듈 사용<br>
 
-#### 3. 모듈을 이용해서 HTTPP 통신이 불안정
-- 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 오류 
-- 통신이 돼도 느림
+#### 2. 모듈을 이용해서 HTTPP 통신이 불안정
+- 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 오류 <br>
+- 통신이 돼도 느림<br>
 
 3-1. 아두이노와 ESP센서의 연결을 바꿔서 진행
+수정 전 
 <img src="https://github.com/user-attachments/assets/e8df76e6-84e3-44a8-a5fb-9d98b90bcf32" width=300 height=300>
-->
+
+수정 후
 <img src="https://github.com/user-attachments/assets/990a22b5-7e7d-4dc9-a2ea-4df1fd489d09" width=300 height=300>
 
