@@ -6,7 +6,7 @@
 
 ## 사용한 센서 및 모듈 등
 - 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
-<img src="https://github.com/user-attachments/assets/2a2c8fa0-c9c0-40fe-a530-66cf9263ddc1" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/96d258a5-5a50-4fe7-825e-f15096a0827a" width=300 height=300>
 
 
 ## 진행
