@@ -4,9 +4,9 @@
 ## 역할 
 - 압력센서의 값을 아두이노로 받아 WIFI모듈을 통해 서버에 전송
 
-## 사용한 센서 및 모듈
+## 사용한 센서 및 모듈 등
 - 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
-<img src="https://github.com/user-attachments/assets/c21b3275-29b4-493e-9404-ac8fcf59b7cf" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/2a2c8fa0-c9c0-40fe-a530-66cf9263ddc1" width=300 height=300>
 
 
 ## 진행
