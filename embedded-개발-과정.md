@@ -46,6 +46,6 @@
 수정 전 <br>
 <img src="https://github.com/user-attachments/assets/e8df76e6-84e3-44a8-a5fb-9d98b90bcf32" width=300 height=300>
 
-수정 후<br>
+수정 후(GPIO0연결)<br>
 <img src="https://github.com/user-attachments/assets/50aa2b87-1244-42c1-8bd7-9d99b8946e24" width=300 height=300>
 
