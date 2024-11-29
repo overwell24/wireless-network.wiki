@@ -28,6 +28,50 @@ React 와 React Native 를 이용해서
 (더미 데이터를 이용해서 혼잡도 계산 및 좌석 배치도 테스트 진행)
 <img width="384" alt="스크린샷 2024-11-19 오후 3 49 10" src="https://github.com/user-attachments/assets/732e1c4c-c485-400b-85bc-ccd69625730b">
 
+## 1회차 개발 진행 문제사항
+**문제 1. Node.js 버전 불일치**
+> 로컬 환경에서 npm start 실행 시 오류 발생 
+- Node.js 삭제 후 팀원과 동일한 버전 v18.20.4 으로 재설치
+<br>
+
+**문제 2. ENOENT 오류**  
+> 손상된 npm 캐시 또는 패키지 설치 문제로 인해 npm install 실행 시 경로 관련 오류 발생  
+* 캐시 삭제 후  패키지 재설치
+```
+npm cache clean --force
+npm install
+```
+<br>
+
+**문제 3. npm start 스크립트 오류** 
+> package.json 내 "start" 스크립트 정의 누락 또는 손상된 파일로 인해 실행 불가  
+* 패키지 재설치
+```
+npm uninstall react-scripts  
+npm install react-scripts  
+ 
+npm uninstall prompts
+npm install prompts
+
+npm uninstall cross-spawn
+npm install cross-spawn
+```
+
+
+**문제 4. 스크립트 및 의존성 관련 오류**  
+>Windows와 macOS 환경 차이로 인해 node_modules이 호환되지 않아 npm start 실행 불가 
+ 
+* node_modules폴더와 package_lock.json파일(의존성 정보 캐시) 초기화
+```
+ Remove-Item -Recurse -Force node_modules
+ Remove-Item -Force package-lock.json
+ npm install
+```
+
+**문제 5. .DS_Store 파일 관련 오류**
+  > macOS 환경에서 자동 생성되는 .DS_Store 파일 -> 충돌 발생  
+  * .DS_Store 파일 삭제
+
 ## 2회차 개발 진행
 - 더미 데이터 말고 실제 데이터베이스와 API 필요함.
 - 요구사항 명세서 작성 및 백엔드 담당자에게 전달.
