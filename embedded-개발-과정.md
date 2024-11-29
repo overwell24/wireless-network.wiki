@@ -79,6 +79,8 @@
 ### 4. 연결에 저항 추가 (*참고 사이트* - https://rasino.tistory.com/297)
 - 회로도에 저항을 참고해서 저항을 이용해서 안정적으로 통신 성공
 - 펌웨어 업데이트한 모듈이 아닌 여분의 esp8266모듈로 진행
+- ESP8266의 CH_PD핀에 저항 10K 저항을 연결
+- ESP8266의 전원상태를 제어하는 CH_PD에 저항을 연결해서 안정적으로 전원이 연결되므로 안정적인 통신이 가능한것 같다.
 
 참고한 회로도 사진<br>
 <img src="https://github.com/user-attachments/assets/18369f8f-d873-4047-bc3a-ad340e70bf22" width=300 height=300>
