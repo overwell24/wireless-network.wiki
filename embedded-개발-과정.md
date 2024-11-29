@@ -48,13 +48,11 @@
 - 다양한 회로도를 참고해서 AT명령어를 통해서 테스트해봐도 안정적인 통신이 잘 안된다.
 - 펌웨어 업데이트 진행하기로 결정
 
-수정 전 <br>
+참고해서 시도해본 회로도 사진들
 <img src="https://github.com/user-attachments/assets/e8df76e6-84e3-44a8-a5fb-9d98b90bcf32" width=300 height=300>
-
-수정 후(GPIO0연결)<br>
-<img src="https://github.com/user-attachments/assets/50aa2b87-1244-42c1-8bd7-9d99b8946e24" width=300 height=300>
-
-
+<img src="https://github.com/user-attachments/assets/2bb1cbe8-2308-4716-9c65-4640563b7725" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/52b0c977-8c26-4d60-a1a6-ca0eabed780f" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/cec6d584-3490-4bf8-9cc1-e602f1dcd7db" width=300 height=300>
 
 
 
