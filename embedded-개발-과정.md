@@ -59,7 +59,7 @@
 - 구글링, YOUTUBE을 참고해서 펌웨어 업데이트 진행
 - 업데이트 진행 후 더 이상해진 모듈..
 
-펌웨어 업데이트 참고 회로도<br>
+참고한 펌웨어 업데이트 회로도<br>
 <img src="https://github.com/user-attachments/assets/939da6f8-0a4e-4dce-be18-15c5b56ea61b" width=300 height=300>
 
 펌웨어 업데이트 연결 사진<br>
@@ -75,7 +75,7 @@
 - 회로도에 저항을 참고해서 저항을 이용해서 안정적으로 통신 성공
 - 펌웨어 업데이트한 모듈이 아닌 여분의 esp8266모듈로 진행
 
-참고 회로도 사진<br>
+참고한 회로도 사진<br>
 <img src="https://github.com/user-attachments/assets/18369f8f-d873-4047-bc3a-ad340e70bf22" width=300 height=300>
 <img src="https://github.com/user-attachments/assets/ddebffb8-6920-4f29-bdd0-53343a6c0d68" width=300 height=300>
 
