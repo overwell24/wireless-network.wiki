@@ -16,13 +16,15 @@
 
 2.AT명령어로 모듈 동작 확인
 
-<img src="https://github.com/user-attachments/assets/a05cea46-d2f5-471f-b3ae-5461c4b6021b" width=500 height=300>
+<img src="https://github.com/user-attachments/assets/a05cea46-d2f5-471f-b3ae-5461c4b6021b" width=700 height=300>
 
 3. HTTP 요청 확인
 
-<img src="https://github.com/user-attachments/assets/ae2d90e1-a327-45b8-932b-270794e250bb" width=500 height=300>
+<img src="https://github.com/user-attachments/assets/ae2d90e1-a327-45b8-932b-270794e250bb" width=700 height=300>
 
 4. 압력센의 값을 측정해서 서버에 전송 확인
+<img src="https://github.com/user-attachments/assets/7e3ab146-7073-4f1d-bb55-6a9e16b77483" width=700 height=300>
+
 
 
 ## 에러사항 해결 시도한 점
@@ -38,14 +40,28 @@
 1-4. 내장된 아두이노에서 WIFI모듈을 별도로 구입해서 사용하기로 결정<br>
 
 
-#### 2. 모듈을 이용해서 HTTPP 통신이 불안정
+#### 2. 모듈을 이용해서 HTTP 통신이 불안정 (*참고 사이트* - https://rasino.tistory.com/297)
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 통신 불안정성<br>
 - 통신이 돼도 느림<br>
 - 아두이노와 ESP센서의 연결을 바꿔서 진행<br>
+- 다양한 회로도를 참고해서 AT명령어를 통해서 테스트해봐도 안정적인 통신이 잘 안된다.
+- 펌웨어 업데이트 진행하기로 결정
 
 수정 전 <br>
 <img src="https://github.com/user-attachments/assets/e8df76e6-84e3-44a8-a5fb-9d98b90bcf32" width=300 height=300>
 
 수정 후(GPIO0연결)<br>
 <img src="https://github.com/user-attachments/assets/50aa2b87-1244-42c1-8bd7-9d99b8946e24" width=300 height=300>
+
+### 3. 펌웨어 업데이트 
+- 구글링, YOUTUBE을 참고해서 펌웨어 업데이트 진행
+
+펌웨어 업데이트 참고 회로도<br>
+<img src="https://github.com/user-attachments/assets/939da6f8-0a4e-4dce-be18-15c5b56ea61b" width=300 height=300>
+
+펌웨어 업데이트 연결 사진<br>
+<img src="https://github.com/user-attachments/assets/3e76c0b5-fb9f-4a3f-ad12-daa967c65ee0" width=300 height=300>
+
+펌웨어 업데이트 사진<br>
+<img src="https://github.com/user-attachments/assets/0fecf843-21c8-4777-8c40-b9798552c852" width=300 height=300>
 
