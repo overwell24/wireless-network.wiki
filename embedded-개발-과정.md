@@ -53,8 +53,11 @@
 수정 후(GPIO0연결)<br>
 <img src="https://github.com/user-attachments/assets/50aa2b87-1244-42c1-8bd7-9d99b8946e24" width=300 height=300>
 
-### 3. 펌웨어 업데이트 
+
+
+### 3. 펌웨어 업데이트 (*참고 사이트* - https://rasino.tistory.com/297) <br>
 - 구글링, YOUTUBE을 참고해서 펌웨어 업데이트 진행
+- 업데이트 진행 후 더 이상해진 모듈..
 
 펌웨어 업데이트 참고 회로도<br>
 <img src="https://github.com/user-attachments/assets/939da6f8-0a4e-4dce-be18-15c5b56ea61b" width=300 height=300>
@@ -63,5 +66,8 @@
 <img src="https://github.com/user-attachments/assets/3e76c0b5-fb9f-4a3f-ad12-daa967c65ee0" width=300 height=300>
 
 펌웨어 업데이트 사진<br>
-<img src="https://github.com/user-attachments/assets/0fecf843-21c8-4777-8c40-b9798552c852" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/0f8bf6bb-30e7-42ec-855a-a99e6e2f8e6b" width=300 height=300>
+
+펌웨어 업데이트 후 통신먹통<br>
+<img src="https://github.com/user-attachments/assets/7801a734-1ed8-4dc1-9dc4-83dbe56d015f" width=300 height=300>
 
