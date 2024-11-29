@@ -40,7 +40,7 @@
 1-4. 내장된 아두이노에서 WIFI모듈을 별도로 구입해서 사용하기로 결정<br>
 
 
-#### 2. 모듈을 이용해서 HTTP 통신이 불안정 (*참고 사이트* - https://rasino.tistory.com/297)
+#### 2. 모듈을 이용해서 HTTP 통신이 불안정 
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 통신 불안정성<br>
 - 통신이 돼도 느림<br>
 - 아두이노와 ESP센서의 연결을 바꿔서 진행<br>
@@ -70,4 +70,12 @@
 
 펌웨어 업데이트 후 통신먹통<br>
 <img src="https://github.com/user-attachments/assets/7801a734-1ed8-4dc1-9dc4-83dbe56d015f" width=300 height=300>
+
+### 4. 연결에 저항 추가 (*참고 사이트* - https://rasino.tistory.com/297)
+- 회로도에 저항을 참고해서 저항을 이용해서 안정적으로 통신 성공
+- 펌웨어 업데이트한 모듈이 아닌 여분의 esp8266모듈로 진행
+
+참고 회로도 사진<br>
+<img src="https://github.com/user-attachments/assets/18369f8f-d873-4047-bc3a-ad340e70bf22" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/ddebffb8-6920-4f29-bdd0-53343a6c0d68" width=300 height=300>
 
