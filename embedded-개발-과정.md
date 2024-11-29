@@ -6,7 +6,7 @@
 
 ## 사용한 센서 및 모듈 등
 - 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
-<img src="https://github.com/user-attachments/assets/96d258a5-5a50-4fe7-825e-f15096a0827a" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/a4522fba-13a3-45b3-ad33-e7fcadfe1b0b" width=700 height=300>
 
 
 ## 진행
@@ -40,6 +40,7 @@
 1-4. 내장된 아두이노에서 WIFI모듈을 별도로 구입해서 사용하기로 결정<br>
 
 
+
 #### 2. 모듈을 이용해서 HTTP 통신이 불안정 
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 통신 불안정성<br>
 - 통신이 돼도 느림<br>
@@ -55,6 +56,9 @@
 
 
 
+
+
+
 ### 3. 펌웨어 업데이트 (*참고 사이트* - https://rasino.tistory.com/297) <br>
 - 구글링, YOUTUBE을 참고해서 펌웨어 업데이트 진행
 - 업데이트 진행 후 더 이상해진 모듈..
@@ -63,13 +67,16 @@
 <img src="https://github.com/user-attachments/assets/939da6f8-0a4e-4dce-be18-15c5b56ea61b" width=300 height=300>
 
 펌웨어 업데이트 연결 사진<br>
-<img src="https://github.com/user-attachments/assets/3e76c0b5-fb9f-4a3f-ad12-daa967c65ee0" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/3e76c0b5-fb9f-4a3f-ad12-daa967c65ee0" width=700 height=300>
 
 펌웨어 업데이트 사진<br>
 <img src="https://github.com/user-attachments/assets/0f8bf6bb-30e7-42ec-855a-a99e6e2f8e6b" width=300 height=300>
 
 펌웨어 업데이트 후 통신먹통<br>
-<img src="https://github.com/user-attachments/assets/7801a734-1ed8-4dc1-9dc4-83dbe56d015f" width=300 height=300>
+<img src="https://github.com/user-attachments/assets/7801a734-1ed8-4dc1-9dc4-83dbe56d015f" width=700 height=300>
+
+
+
 
 ### 4. 연결에 저항 추가 (*참고 사이트* - https://rasino.tistory.com/297)
 - 회로도에 저항을 참고해서 저항을 이용해서 안정적으로 통신 성공
