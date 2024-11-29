@@ -86,3 +86,12 @@
 <img src="https://github.com/user-attachments/assets/18369f8f-d873-4047-bc3a-ad340e70bf22" width=300 height=300>
 <img src="https://github.com/user-attachments/assets/ddebffb8-6920-4f29-bdd0-53343a6c0d68" width=300 height=300>
 
+
+## 코드 명령어 정리
+'''bash
+AT //WIFI 모듈 통신 확인
+AT+CWMODE=1 //ESP8266 모듈 모드 설정 
+AT+CWJAP="SSID","PASSWORD" // WIFI연결
+AT+CIPSTART="[PROTOCOL]","[SERVER]",[PORT] // 서버연결
+AT+CIPSEND=[LENGTH] //데이터 전송 전 전송할 데이터 길이 선언
+'''
