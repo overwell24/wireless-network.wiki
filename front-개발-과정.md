@@ -99,8 +99,7 @@ npm install cross-spawn
 
 ## 2회차 개발 진행 문제사항
 ### Restful API 연결 중 오류
-![스크린샷 2024-11-30 001202](https://github.com/user-attachments/assets/7ecce5de-8c2b-4a70-90c8-29a4d58065a3)
-![스크린샷 2024-11-30 001219](https://github.com/user-attachments/assets/87d37537-fa05-490e-9539-17bd5a2997b4)
+![스크린샷 2024-11-30 001202](https://github.com/user-attachments/assets/7ecce5de-8c2b-4a70-90c8-29a4d58065a3)![스크린샷 2024-11-30 001219](https://github.com/user-attachments/assets/87d37537-fa05-490e-9539-17bd5a2997b4)
 
 
 **1. Axios 설정**
