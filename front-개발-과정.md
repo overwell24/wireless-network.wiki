@@ -116,7 +116,7 @@ npm install cross-spawn
 (연결 성공 후 테스트 데이터 받아와서 넣은 모습)
 ![스크린샷 2024-11-30 001308](https://github.com/user-attachments/assets/ca023c97-b5c7-4741-a8ff-dff807ec5fa4)
 ### 이후 오류
-* 주변 실제 카페들의 마커가 뜨지 않는 문제 발생  
+* **주변 실제 카페들의 마커가 사라지는 문제 발생**  
 Kakao API 데이터와 서버 데이터의 매번 병합 로직으로 인한 누락 가능성  
 fetchCafes에서 데이터와 카카오 데이터를 혼동
 
