@@ -108,7 +108,7 @@ npm install cross-spawn
 
 **2. CORS 정책 문제** 
 * 다른 출처의 리소스에 대한 접근을 제한하는 보안 기능
-* package.json에 Proxy 설정
+* 요청 우회를 위한 package.json에 Proxy 설정
 
 **3. HTTP/HTTPS 통일**
 * 사이트 주소, 서버 주소, 프록시 설정 주소를 모두 일치하도록 확인  
