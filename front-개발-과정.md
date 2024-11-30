@@ -59,7 +59,7 @@ npm install cross-spawn
 
 
 **문제 4. 스크립트 및 의존성 관련 오류**  
->Windows와 macOS 환경 차이로 인해 node_modules이 호환되지 않아 npm start 실행 불가 
+> Windows와 macOS 환경 차이로 인해 node_modules이 호환되지 않아 npm start 실행 불가 
  
 * node_modules폴더와 package_lock.json파일(의존성 정보 캐시) 초기화
 ```
@@ -100,17 +100,19 @@ npm install cross-spawn
 ## 2회차 개발 진행 문제사항
 ### Restful API 연결 중 오류
 ![스크린샷 2024-11-30 001202](https://github.com/user-attachments/assets/7ecce5de-8c2b-4a70-90c8-29a4d58065a3)
+![스크린샷 2024-11-30 001219](https://github.com/user-attachments/assets/87d37537-fa05-490e-9539-17bd5a2997b4)
 
-**Axios 설정**
--baseURL을 /api로만 설정하고, 실제 엔드포인트(/api/cafes)를 추가하지 않음
-- 설계 엔드포인트에 맞춰 세부 경로 수정 api.get('/cafes')  
+
+**1. Axios 설정**
+* baseURL을 /api로만 설정하고, 실제 엔드포인트(/api/cafes)를 추가하지 않음
+* 설계 엔드포인트에 맞춰 세부 경로 수정 api.get('/cafes')  
 
 **2. CORS 정책 문제** 
->다른 출처의 리소스에 대한 접근을 제한하는 보안 기능
--package.json에 Proxy 설정
+* 다른 출처의 리소스에 대한 접근을 제한하는 보안 기능
+* package.json에 Proxy 설정
 
-**HTTP/HTTPS 통일**
--사이트 주소, 서버 주소, 프록시 설정 주소를 모두 일치하도록 확인
+**3. HTTP/HTTPS 통일**
+* 사이트 주소, 서버 주소, 프록시 설정 주소를 모두 일치하도록 확인
 
 
 
