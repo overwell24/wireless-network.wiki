@@ -98,6 +98,25 @@ npm install cross-spawn
 
 
 ## 2회차 개발 진행 문제사항
+### Restful API 연결 중 오류
+![스크린샷 2024-11-30 001202](https://github.com/user-attachments/assets/7ecce5de-8c2b-4a70-90c8-29a4d58065a3)
+
+**Axios 설정**
+-baseURL을 /api로만 설정하고, 실제 엔드포인트(/api/cafes)를 추가하지 않음
+- 설계 엔드포인트에 맞춰 세부 경로 수정 api.get('/cafes')  
+
+**2. CORS 정책 문제** 
+>다른 출처의 리소스에 대한 접근을 제한하는 보안 기능
+-package.json에 Proxy 설정
+
+**HTTP/HTTPS 통일**
+-사이트 주소, 서버 주소, 프록시 설정 주소를 모두 일치하도록 확인
+
+
+
+
+
+
 
 ## 백엔드 요구사항 명세서
 
