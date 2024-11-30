@@ -117,11 +117,12 @@ npm install cross-spawn
 ![스크린샷 2024-11-30 001308](https://github.com/user-attachments/assets/ca023c97-b5c7-4741-a8ff-dff807ec5fa4)
 ### 이후 오류
 * 주변 실제 카페들의 마커가 뜨지 않는 문제 발생  
-Kakao API 데이터와 서버 데이터의 매번 병합 로직으로 인한 누락 가능성
+Kakao API 데이터와 서버 데이터의 매번 병합 로직으로 인한 누락 가능성  
 fetchCafes에서 데이터와 카카오 데이터를 혼동
 
-*데이터를 각각 관리하는 것은 동일하나, 병합시 초기에 한 번 병합하여 단일 상태로 관리
-*이후 추가 병합 필요하지 않음
+* 데이터를 각각 관리하는 것은 동일하나, 병합시 초기에 한 번 병합하여 단일 상태로 관리
+* *kakao.maps.d.ts에서 category_group_code가 배열로도 받을 수 있도록 타입을 확장
+kakao.maps.d.ts: 카카오 맵 API의 타입 선언 파일
 
 
 
