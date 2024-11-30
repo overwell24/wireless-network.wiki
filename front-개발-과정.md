@@ -121,8 +121,8 @@ Kakao API 데이터와 서버 데이터의 매번 병합 로직으로 인한 누
 fetchCafes에서 데이터와 카카오 데이터를 혼동
 
 * 데이터를 각각 관리하는 것은 동일하나, 병합시 초기에 한 번 병합하여 단일 상태로 관리
-* *kakao.maps.d.ts에서 category_group_code가 배열로도 받을 수 있도록 타입을 확장
-kakao.maps.d.ts: 카카오 맵 API의 타입 선언 파일
+* *kakao.maps.d.ts에서 category_group_code가 배열로도 받을 수 있도록 타입을 확장  
+ *kakao.maps.d.ts: 카카오 맵 API의 타입 선언 파일
 
 
 
