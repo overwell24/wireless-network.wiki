@@ -77,10 +77,20 @@ npm install cross-spawn
 - 실제 데이터 혼잡도 및 좌석 정보 표시
 - 전체 좌석 보기, 상제 정보 보기
 - 카페 목록 업데이트
-- 상세정보페이지 UI 개선
+- 상세정보페이지 UI 개선  
+
 (서버에서 받아온 실제 데이터 반영)
-![image](https://github.com/user-attachments/assets/a7de69ac-707a-4d0b-bfe3-c7dd121d2889)
+![image](https://github.com/user-attachments/assets/a7de69ac-707a-4d0b-bfe3-c7dd121d2889)  
+
 (주변 실제 카페들에 더미데이터를 입력)
+![image](https://github.com/user-attachments/assets/bdb3f049-32a9-4005-8ddf-2cae5c88c500)  
+
+(카페 목록으로 보기)
+![image](https://github.com/user-attachments/assets/c1c954f8-6dba-491c-9245-0d20c59f3a47)
+
+(상세 정보 페이지)
+![image](https://github.com/user-attachments/assets/5d4df1e6-a9b5-43f2-974f-3d0354b3c7c8)
+
 - 요구사항 명세서 작성 및 백엔드 담당자에게 전달.
 
 ## 백엔드 요구사항 명세서
