@@ -5,7 +5,7 @@
 - 압력센서의 값을 아두이노로 받아 WIFI모듈을 통해 서버에 전송
 
 ## 사용한 센서 및 모듈 등
-- 아두이노, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블
+- 아두이노 Uno, WIFI모듈(ESP8266), 압력센서(FSR센서), USB케이블, 저항
 <img src="https://github.com/user-attachments/assets/a4522fba-13a3-45b3-ad33-e7fcadfe1b0b" width=700 height=400>
 
 
@@ -22,9 +22,8 @@
 
 <img src="https://github.com/user-attachments/assets/ae2d90e1-a327-45b8-932b-270794e250bb" width=700 height=300>
 
-4. 압력센의 값을 측정해서 서버에 전송 확인
-<img src="https://github.com/user-attachments/assets/7e3ab146-7073-4f1d-bb55-6a9e16b77483" width=700 height=300>
-
+4. 압력센의 값을 측정해서 서버에 전송
+<img src="https://github.com/user-attachments/assets/7e3ab146-7073-4f1d-bb55-6a9e16b77483" width=700 height=300><br>
 
 
 ## 에러사항 해결 시도한 점
@@ -41,7 +40,7 @@
 
 
 
-#### 2. 모듈을 이용해서 HTTP 통신이 불안정 
+#### 2. 모듈을 이용한 통신이 불안정 
 - 모듈 테스트할 때 통신이 됐다가 안됐다가 하는 통신 불안정성<br>
 - 통신이 돼도 느림<br>
 - 아두이노와 ESP센서의 연결을 바꿔서 진행<br>
@@ -76,7 +75,7 @@
 
 
 
-### 4. 연결에 저항 추가 (*참고 사이트* - https://rasino.tistory.com/297)
+### 4. CH_PD핀과 아두이노 3.3V 연결 부분에 저항 추가 (*참고 사이트* - https://rasino.tistory.com/297)
 - 회로도에 저항을 참고해서 저항을 이용해서 안정적으로 통신 성공
 - 펌웨어 업데이트한 모듈이 아닌 여분의 esp8266모듈로 진행
 - ESP8266의 CH_PD핀에 저항 10K 저항을 연결
@@ -87,10 +86,10 @@
 <img src="https://github.com/user-attachments/assets/ddebffb8-6920-4f29-bdd0-53343a6c0d68" width=300 height=300>
 
 
-## 코드 명령어 정리
+## AT 명령어 정리
 ```bash
 AT //WIFI 모듈 통신 확인
-AT+CWMODE=1 //ESP8266 모듈 모드 설정 
+AT+CWMODE=1 //ESP82* 66 모듈 모드 설정 
 AT+CWJAP="SSID","PASSWORD" // WIFI연결
 AT+CIPSTART="[PROTOCOL]","[SERVER]",[PORT] // 서버연결
 AT+CIPSEND=[LENGTH] //데이터 전송 전 전송할 데이터 길이 선언
