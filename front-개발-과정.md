@@ -95,7 +95,6 @@ npm install cross-spawn
 (메인 페이지 아래)
 ![image](https://github.com/user-attachments/assets/2fe74c3f-32ce-4423-8c8f-b7a7906773a3)
 
-- 요구사항 명세서 작성 및 백엔드 담당자에게 전달.
 
 
 ## 2회차 개발 진행 문제사항
