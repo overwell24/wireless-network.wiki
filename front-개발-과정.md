@@ -328,8 +328,8 @@ CREATE TABLE status_history (
 <img width="846" alt="스크린샷 2024-12-03 오후 4 59 02" src="https://github.com/user-attachments/assets/fd9da7f9-f9d6-452a-ab87-e613bc863dc6">
 
 (기본 UI 및 테마 색상은 웹과 통일)
-<img width="300" alt="스크린샷 2024-12-03 오후 4 52 41" src="https://github.com/user-attachments/assets/45c413be-2fa6-4781-a193-39a807460167">
-<img width="300" alt="스크린샷 2024-12-03 오후 4 53 02" src="https://github.com/user-attachments/assets/b8e067e9-9244-40f1-be62-4426aa8072db">
+<img width="500" alt="스크린샷 2024-12-03 오후 4 52 41" src="https://github.com/user-attachments/assets/45c413be-2fa6-4781-a193-39a807460167">
+<img width="500" alt="스크린샷 2024-12-03 오후 4 53 02" src="https://github.com/user-attachments/assets/b8e067e9-9244-40f1-be62-4426aa8072db">
 
 (백엔드 API에서 실시간 좌석 점유율 데이터를 받아옴)
 <img width="694" alt="스크린샷 2024-12-03 오후 5 04 08" src="https://github.com/user-attachments/assets/6d172611-5496-4b2f-9e17-2d422962c08d">
@@ -342,7 +342,7 @@ CREATE TABLE status_history (
 <img width="520" alt="스크린샷 2024-12-03 오후 6 05 54" src="https://github.com/user-attachments/assets/bd78c6da-91aa-4e4b-ae3f-d46e869f4bde">
 
 (상세페이지를 구현하여 직관적으로 혼잡도와 좌석배치 안내)
-<img width="300" alt="스크린샷 2024-12-03 오후 4 53 15" src="https://github.com/user-attachments/assets/727e5bf9-7d63-44a0-ab57-9e590b54bb38">
-<img width="300" alt="스크린샷 2024-12-03 오후 4 53 31" src="https://github.com/user-attachments/assets/7ed55b75-3a0d-4c25-8f58-e4c232702c03">
+<img width="500" alt="스크린샷 2024-12-03 오후 4 53 15" src="https://github.com/user-attachments/assets/727e5bf9-7d63-44a0-ab57-9e590b54bb38">
+<img width="500" alt="스크린샷 2024-12-03 오후 4 53 31" src="https://github.com/user-attachments/assets/7ed55b75-3a0d-4c25-8f58-e4c232702c03">
 
 
