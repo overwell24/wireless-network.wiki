@@ -15,6 +15,7 @@
 - [[설계| 설계]]
 - [[front 개발| front 개발 과정]]
 - [[server 개발 과정| server 개발 과정]]
+- [[cctv-server 개발 과정| cctv-server 개발 과정]]
 - [[embedded 개발 과정| embedded 개발 과정]]
 - [[서버 배포 | 서버 배포]]
 
