@@ -338,4 +338,11 @@ CREATE TABLE status_history (
 <img width="392" alt="스크린샷 2024-12-03 오후 5 06 33" src="https://github.com/user-attachments/assets/5d6411b5-9fd7-48e9-af78-9b2de92a8622">
 <img width="302" alt="스크린샷 2024-12-03 오후 5 07 13" src="https://github.com/user-attachments/assets/62e1a86d-d4ba-4e81-8304-784dd15e484e">
 
-(실시간 데이터 처리 
+(실시간 데이터 처리 (폴링 방식 적용,5초마다 데이터 불러오기)
+<img width="520" alt="스크린샷 2024-12-03 오후 6 05 54" src="https://github.com/user-attachments/assets/bd78c6da-91aa-4e4b-ae3f-d46e869f4bde">
+
+(상세페이지를 구현하여 직관적으로 혼잡도와 좌석배치 안내)
+<img width="300" alt="스크린샷 2024-12-03 오후 4 53 15" src="https://github.com/user-attachments/assets/727e5bf9-7d63-44a0-ab57-9e590b54bb38">
+<img width="300" alt="스크린샷 2024-12-03 오후 4 53 31" src="https://github.com/user-attachments/assets/7ed55b75-3a0d-4c25-8f58-e4c232702c03">
+
+
