@@ -342,3 +342,11 @@ CREATE TABLE status_history (
 <img width="300" alt="스크린샷 2024-12-03 오후 4 52 41" src="https://github.com/user-attachments/assets/45c413be-2fa6-4781-a193-39a807460167">
 <img width="300" alt="스크린샷 2024-12-03 오후 4 53 02" src="https://github.com/user-attachments/assets/b8e067e9-9244-40f1-be62-4426aa8072db">
 
+(백엔드 API에서 실시간 좌석 점유율 데이터를 받아옴)
+<img width="694" alt="스크린샷 2024-12-03 오후 5 04 08" src="https://github.com/user-attachments/assets/6d172611-5496-4b2f-9e17-2d422962c08d">
+
+(검색 기능을 통해 가져온 카페 데이터와 API로 받아온 카페 데이터 개별 구조체 선언 및 디코딩)
+<img width="392" alt="스크린샷 2024-12-03 오후 5 06 33" src="https://github.com/user-attachments/assets/5d6411b5-9fd7-48e9-af78-9b2de92a8622">
+<img width="302" alt="스크린샷 2024-12-03 오후 5 07 13" src="https://github.com/user-attachments/assets/62e1a86d-d4ba-4e81-8304-784dd15e484e">
+
+(실시간 데이터 처리 
